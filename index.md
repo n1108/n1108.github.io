@@ -5,7 +5,6 @@ title: Welcome to Leo Niu's Page~
 
 ## Do you want to know about me?
 ### 基本信息
-来自：贵州<br>
 姓名：Leo Niu
 
 ### 兴趣爱好
