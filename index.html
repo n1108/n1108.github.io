@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="你好，我是 Leo Niu。这里有我的兴趣小记，还有一张送给你的灵感签。">
+  <title>Leo Niu · 个人主页</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="wave" viewBox="0 0 50 44">
+      <path d="M12 23a13 13 0 0 1 26 0" fill="#f49e56"/>
+      <g stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M3 25q5-5 11 0t11 0 11 0 11 0M4 34q5-5 11 0t11 0 11 0 9 0"/>
+      </g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+  <header class="wrap">
+    <a class="logo" href="#top" lang="en"><svg aria-hidden="true"><use href="#wave"/></svg>Leo Niu</a>
+    <nav aria-label="主要导航">
+      <a href="#about">关于我</a>
+      <a href="#interests">兴趣小记</a>
+      <a href="#ideas">灵感签</a>
+    </nav>
+    <button class="mode" type="button" aria-label="切换到夜间模式" title="切换到夜间模式" hidden>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>
+        <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+      </svg>
+    </button>
+  </header>
+  <main class="wrap">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="bio">
+        <p class="hello">你好，我是
+          <svg width="33" height="34" viewBox="0 0 33 34" aria-hidden="true"><path d="M5 22 9 5m5 20L26 12M20 31l10-4" stroke="#ef884a" stroke-width="4" stroke-linecap="round"/></svg>
+        </p>
+        <h1 id="name" lang="en">Leo Niu<span>.</span></h1>
+        <p class="description">喜欢音乐和运动，也喜欢认识新朋友。<br>对新鲜事充满好奇，乐于帮忙，爱开玩笑。</p>
+        <a class="cta" href="#interests">看看我的兴趣 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="postcard">
+        <img src="哈.jpg" alt="一轮淡金色的太阳映在浅蓝的海面上，浪花漫过岸边的礁石。" width="960" height="684">
+        <figcaption lang="en">A quiet moment by the sea</figcaption>
+        <svg class="stamp" viewBox="0 0 200 130" aria-hidden="true">
+          <defs><path id="ring" d="M97 65a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs>
+          <g stroke="currentColor" fill="none" stroke-width="2">
+            <path d="M3 54q16-9 34 0t34 0 21-4M3 65q16-9 34 0t34 0 21-4M3 76q16-9 34 0t34 0 21-4M3 87q16-9 34 0t34 0 23-5"/>
+            <circle cx="138" cy="65" r="57"/><circle cx="138" cy="65" r="36"/>
+            <path d="m114 66 48-18-15 36-10-13-9 7 1-10 27-16-19 19m-8-3-15-2" stroke-linejoin="round"/>
+          </g>
+          <text fill="currentColor" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="2"><textPath href="#ring" textLength="255">★ LEO NIU ★ BY THE SEA </textPath></text>
+        </svg>
+      </figure>
+    </section>
+    <section id="interests" aria-labelledby="notes-title">
+      <h2 id="notes-title">兴趣小记</h2>
+      <div class="notes">
+        <article>
+          <svg class="sketch" viewBox="0 0 140 105" aria-hidden="true">
+            <g transform="rotate(-12 65 56)">
+              <path d="M26 63C18 0 110-7 105 64l-8-1C99 6 27 11 34 62Z" fill="#6292d9"/>
+              <path d="M34 54c-23-5-23 38 2 35m60-35c24-6 25 38 0 35" fill="#fff9e9"/>
+              <rect x="31" y="49" width="15" height="43" rx="7" fill="#4274c1"/>
+              <rect x="85" y="49" width="15" height="43" rx="7" fill="#4274c1"/>
+              <path d="M36 58v23m55-22v20" stroke="#bfdcff" stroke-width="2"/>
+            </g>
+            <path d="M59 68V47l17-4v20M59 52l17-4"/>
+            <g fill="currentColor"><ellipse cx="55" cy="68" rx="5" ry="3"/><ellipse cx="72" cy="63" rx="5" ry="3"/></g>
+            <path d="m111 13-1 11m7 2 8-7m-6 14 9-1"/>
+          </svg>
+          <h3>听音乐</h3>
+          <p>有时被一句歌词打动，有时只是喜欢鼓点落下的那一瞬间。好歌值得多听几遍。</p>
+        </article>
+        <article>
+          <svg class="sketch" viewBox="0 0 140 105" aria-hidden="true">
+            <g transform="rotate(-13 75 62)">
+              <path d="M22 73q4-17 1-35 7-5 11 4 8 12 19 1l-1-9 11-2q16 23 45 31 16 4 13 16l-99 2Z" fill="#fb965b"/>
+              <path d="M20 70q44 9 101 2l1 9q-37 9-102 0Z" fill="#fffaf3"/>
+              <path d="M24 52q17 2 23 21M93 73q2-10 11-11M47 59l20-3-11 8 21-1" fill="#fffaf3"/>
+              <path d="m66 40-7 5m15 2-7 5m16 1-6 5"/>
+            </g>
+            <path d="M8 50h13M15 41h17m-5-9h14M37 93h62m8 0h9"/>
+          </svg>
+          <h3>动一动</h3>
+          <p>喜欢运动时那种专注的感觉。把注意力交给脚步和呼吸，脑子里也跟着清爽起来。</p>
+        </article>
+        <article>
+          <svg class="sketch" viewBox="0 0 140 105" aria-hidden="true">
+            <path d="M32 64 17 76l4-22C-2 19 52 3 78 24s-1 52-46 40Z" fill="#ffca59"/>
+            <path d="M26 41q3-7 7-1m12-1q3-7 7-1M34 50q7 7 13-2"/>
+            <path d="M104 85q-45 5-44-24 3-26 39-22 35 2 22 34l5 19Z" fill="#fffdf4"/>
+            <path d="M82 57v4m19-5v4m-16 7q6 7 13-1m-2-41 3-11m5 16 10-7"/>
+          </svg>
+          <h3>交朋友</h3>
+          <p>从“最近在听什么”聊起，常常能聊到完全意想不到的地方。认识新朋友的乐趣就在这里。</p>
+        </article>
+        <article>
+          <svg class="sketch" viewBox="0 0 140 105" aria-hidden="true">
+            <path d="M13 37q26-3 55 12 23-13 57-11l-2 48q-30-5-53 7-22-10-56-6Z" fill="#64ae90"/>
+            <path d="M21 31q31-2 48 15 19-16 48-14l-2 47q-28-3-46 10-19-14-48-10Z" fill="#fffdf1"/>
+            <path d="M69 46v42m-38-42q13 0 27 8m-27 3q13 0 27 8m21-11q10-7 25-8M79 65q10-7 25-8" stroke-width="2.5"/>
+            <path d="M69 43Q70 23 54 17M67 31Q47 31 44 11q20 0 23 20Zm2-6Q71 7 91 8 86 27 69 25Z" fill="#64ae90"/>
+          </svg>
+          <h3>学新东西</h3>
+          <p>最开心的是终于弄懂了一个“为什么”，还能用几句大白话，把它讲给好奇的朋友听。</p>
+        </article>
+      </div>
+    </section>
+    <section class="ideas" id="ideas" aria-labelledby="ideas-title">
+      <div>
+        <h2 id="ideas-title">送你一张灵感签</h2>
+        <p id="idea" aria-live="polite">挑一首熟悉的歌，这次只听藏在旋律背后的乐器。</p>
+      </div>
+      <button type="button" id="draw" hidden>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-5q2-3 5-3h2m-3-3 3 3-3 3"/>
+        </svg>换一张
+      </button>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span><svg aria-hidden="true"><use href="#wave"/></svg> Leo Niu</span>
+    <a href="#top">回到顶部 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
